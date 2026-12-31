@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LusterStudio — независимая R&amp;D-студия в области ИИ</title>
+  <meta name="description" content="LusterStudio — российская IT-студия в фазе R&D. Исследования локальных языковых моделей, русскоязычной токенизации и суверенных ИИ-решений.">
+  <meta name="theme-color" content="#080b10">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="LusterStudio — R&D в области ИИ">
+  <meta property="og:description" content="Исследования и разработки в области локальных нейросетей, токенизации и децентрализованного инференса.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="LusterStudio">
+        <span class="logo-mark"></span>
+        <span class="logo-text">Luster<span>Studio</span></span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О студии</a>
+        <a href="#labs">Лаборатории</a>
+        <a href="#principles">Принципы</a>
+        <a href="#roadmap">Дорожная карта</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Research &amp; Development · Russia</span>
+        <h1>LusterStudio</h1>
+        <p class="tagline">
+          IT-студия, созданная в России и находящаяся в фазе R&amp;D.
+          Наши усилия направлены на изучение технологий ИИ и других
+          отраслей компании.
+        </p>
+
+        <div class="timer-box" aria-live="polite">
+          <div class="timer-label">До окончания исследовательской фазы</div>
+          <div id="countdown" class="timer-grid"></div>
+          <div class="timer-target">Целевая дата: 28.11.2027</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>О студии</h2>
+        <p class="section-desc">
+          LusterStudio — независимая исследовательская инициатива. Текущий этап
+          посвящён фундаментальным и прикладным экспериментам с малыми русскоязычными
+          моделями, собственными токенизаторами и локальным инференсом.
+        </p>
+        <p class="section-desc">
+          Мы не ведём коммерческую деятельность и не принимаем заказы. Внутренние
+          разработки защищены режимом коммерческой тайны, а публичная часть отражает
+          только проверяемые результаты, гипотезы и протоколы исследований.
+        </p>
+      </div>
+    </section>
+
+    <!-- LABS -->
+    <section id="labs" class="section">
+      <div class="container">
+        <h2>Лабораторные ветки</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="code-tag">LAB // CORE</span>
+            <h3>LusterAI Core</h3>
+            <p>Экспериментальные русскоязычные модели 85M и 250M. Изучение архитектур, режимов обучения и стабильности малых LLM.</p>
+          </article>
+
+          <article class="card">
+            <span class="code-tag">LAB // LINGUA</span>
+            <h3>Токенизация и морфология</h3>
+            <p>Собственный токенизатор с учётом морфологии русского языка. Корпусы классики золотого и серебряного века, оценка сжатия и покрытия.</p>
+          </article>
+
+          <article class="card">
+            <span class="code-tag">LAB // SYSTEMS</span>
+            <h3>Локальный инференс</h3>
+            <p>Исследование стоимости, задержки и устойчивости локального запуска моделей по сравнению с централизованными облачными API.</p>
+          </article>
+
+          <article class="card">
+            <span class="code-tag">LAB // SECURE</span>
+            <h3>Защита интеллектуальной собственности</h3>
+            <p>Режим коммерческой тайны, шифрованные контейнеры, аудит доступа и исследование методов маркировки генеративного текста.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPLES -->
+    <section id="principles" class="section">
+      <div class="container">
+        <h2>Принципы работы</h2>
+        <ul class="principles-list">
+          <li>
+            <strong>Research-first.</strong>
+            До завершения исследовательской фазы студия не оказывает коммерческих услуг.
+          </li>
+          <li>
+            <strong>Local-first.</strong>
+            Приоритет локальному инференсу и суверенности данных, а не зависимости от внешних провайдеров.
+          </li>
+          <li>
+            <strong>Разделение слоёв.</strong>
+            Публичный фасад открыт для проверки метрик и гипотез; ядро (веса, датасеты, код обучения) остаётся закрытым.
+          </li>
+          <li>
+            <strong>Воспроизводимость.</strong>
+            Каждый публичный результат опирается на зафиксированные протоколы и бенчмарки.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="section">
+      <div class="container">
+        <h2>Дорожная карта R&amp;D</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">Q1 2027</div>
+            <h3>Базовые архитектуры и токенизатор</h3>
+            <p>Стабилизация LusterAI 85M/250M, оценка собственного токенизатора, первые воспроизводимые бенчмарки.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Q2–Q3 2027</div>
+            <h3>Масштабирование и сравнение подходов</h3>
+            <p>Исследование scaling-закономерностей для малых русскоязычных моделей, сравнение локального и облачного инференса, проработка мультимодальных слоёв.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Q4 2027 · 28.11.2027</div>
+            <h3>Завершение исследовательской фазы</h3>
+            <p>Подведение итогов R&amp;D, публикация отчётов, оформление правового статуса и подготовка к следующему этапу развития студии.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section id="journal" class="section">
+      <div class="container">
+        <h2>Публикации и дневник</h2>
+        <p class="section-desc">
+          По мере готовности здесь будут появляться открытые отчёты: метрики моделей,
+          результаты сравнения токенизаторов и заметки по инфраструктуре — без раскрытия
+          коммерческой тайны.
+        </p>
+        <ul class="journal-list">
+          <li>
+            <span>Отчёт по токенизатору и корпусу русской классики</span>
+            <span class="status">в работе</span>
+          </li>
+          <li>
+            <span>Сравнение стоимости и задержки локального и облачного инференса</span>
+            <span class="status">план Q2 2027</span>
+          </li>
+          <li>
+            <span>Метрики LusterAI 1.0-classic:85M</span>
+            <span class="status">после стабилизации</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <span class="contact-label">Email для связи</span>
+            <div class="contact-row">
+              <a href="mailto:lusterai@mail.ru" id="email-link">lusterai@mail.ru</a>
+              <button type="button" class="copy-btn" id="copy-email" aria-label="Скопировать email">Копировать</button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Профиль студии (указать ссылку)</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">Telegram</span>
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer">Канал студии (указать ссылку)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="disclaimer">
+        <strong>Правовой статус.</strong>
+        LusterStudio является исследовательским проектом (R&amp;D) и не ведёт
+        предпринимательскую деятельность. На сайте нет прайсов, форм заказа и приёма
+        оплаты. Оформление правового статуса (самозанятость / юридическое лицо) и
+        коммерческое развитие планируются после завершения текущей исследовательской
+        фазы, в соответствии с законодательством РФ.
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span>–2027 LusterStudio.</span>
+        <span>Материалы носят информационный характер.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
